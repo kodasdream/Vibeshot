@@ -4,7 +4,7 @@ Garden is a one-shot game development challenge. Each model gets one attempt to 
 
 [Download the results (CSV)](garden.csv)
 
-Opus 5.6 built **Verdigrange** at Medium effort for $1.56 and scored **47.33%** (568 ÷ 12). Generation time was not reported.
+Opus 5.6 built **Verdigrange** at Medium effort for $1.56 and scored **47.33%** (568 ÷ 12). Generation took 7 hours and 18 minutes.
 
 Gemini 4 Helium scored **24.2%** overall. The CSV leaves its category scores and run details blank because only the overall score was reported.
 
